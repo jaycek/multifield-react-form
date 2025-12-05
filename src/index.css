@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+img{
+  border-radius: 50%;
+}
+
+.profile-main{
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
